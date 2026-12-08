@@ -15,8 +15,8 @@ Authors@R: c(
 Maintainer: Svajunas Plunge <svajunas.plunge@gmail.com>
 Description: Comprehensive set of tools for soft and hard model calibration, validation steps, calculating performance metrics, plotting model output for user decision-making, and updating parameters in the model files.
 License: MIT + file LICENSE
-URL: https://biopsichas.github.io/SWATtunR, https://github.com/biopsichas/SWATtunR
-BugReports: https://github.com/biopsichas/SWATtunR/issues
+URL: https://swativerse.github.io/SWATtunR, https://github.com/swativerse/SWATtunR
+BugReports: https://github.com/swativerse/SWATtunR/issues
 Depends:
     R (>= 4.2.0)
 Imports:
